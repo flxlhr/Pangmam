@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://cvdcqqjjx2pk4"]
+
+[ext_resource type="Script" path="res://hangman.gd" id="1_02hab"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_6jhai"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_8h3fl"]
+size = Vector2(200, 100)
+
+[node name="Game" type="Node2D" unique_id=842775583]
+
+[node name="Hangman" type="Container" parent="." unique_id=2050678756]
+material = SubResource("CanvasItemMaterial_6jhai")
+offset_left = 827.0
+offset_top = 400.0
+offset_right = 867.0
+offset_bottom = 440.0
+
+[node name="Button" type="Button" parent="." unique_id=13078677]
+offset_left = 570.0
+offset_top = 440.0
+offset_right = 640.0
+offset_bottom = 502.0
+script = ExtResource("1_02hab")
+
+[node name="Seil" type="Sprite2D" parent="Button" unique_id=589244677]
+visible = false
+position = Vector2(23, -248)
+scale = Vector2(0.06500002, 0.47260183)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Arm_Rechts" type="Sprite2D" parent="Button" unique_id=383127833]
+visible = false
+position = Vector2(40, -154)
+rotation = -0.6638495
+scale = Vector2(0.025718864, 0.52561086)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Arm_Links" type="Sprite2D" parent="Button" unique_id=1821129401]
+visible = false
+position = Vector2(4.699402, -154.43146)
+rotation = 0.6268174
+scale = Vector2(0.026689775, 0.42700726)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Bein_Rechts" type="Sprite2D" parent="Button" unique_id=168511093]
+visible = false
+position = Vector2(39, -100)
+rotation = -0.6007163
+scale = Vector2(0.040359363, 0.53406787)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Korper" type="Sprite2D" parent="Button" unique_id=1646699058]
+visible = false
+position = Vector2(21, -154)
+scale = Vector2(0.03812867, 0.6874604)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Bein_Links" type="Sprite2D" parent="Button" unique_id=1204536712]
+visible = false
+position = Vector2(6, -99)
+rotation = 0.49104416
+scale = Vector2(0.03875006, 0.45999998)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Kopf" type="Sprite2D" parent="Button" unique_id=595234695]
+visible = false
+position = Vector2(20, -205.99998)
+scale = Vector2(0.19526564, 0.39359978)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Stutze" type="Sprite2D" parent="Button" unique_id=1396743565]
+visible = false
+position = Vector2(202, -237)
+rotation = -2.3819818
+scale = Vector2(0.5032865, 0.19262773)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Balken" type="Sprite2D" parent="Button" unique_id=257387697]
+visible = false
+position = Vector2(136.48248, -291)
+scale = Vector2(1.4848249, 0.42679992)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Hugel" type="Sprite2D" parent="Button" unique_id=1779885557]
+visible = false
+position = Vector2(270, 46)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[node name="Mast" type="Sprite2D" parent="Button" unique_id=931746546]
+visible = false
+position = Vector2(267.5, -138)
+scale = Vector2(0.24499999, 2.6799998)
+texture = SubResource("PlaceholderTexture2D_8h3fl")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
